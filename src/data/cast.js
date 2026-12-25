@@ -1,0 +1,22 @@
+// Fictional cast for the fictional films.
+export const cast = {
+  'neon-monsoon': [['Ira Vaidya', 'Meher'], ['Kabir Sethi', 'Arjun'], ['Naina Kurup', 'The Voice']],
+  'crimson-orbit': [['Lena Okafor', 'Captain Sol'], ['Marcus Hale', 'Devlin'], ['Yuki Tanaka', 'Pell']],
+  'last-lighthouse': [['Tobias Wren', 'Elias'], ['Clara Finch', 'Maren']],
+  'iron-harbour': [['Arul Venkat', 'Selvam'], ['Divya Raman', 'Kayal'], ['Joseph Antony', 'The Foreman']],
+  'midnight-raga': [['Rhea Malhotra', 'Tara'], ['Vivaan Joshi', 'Sameer']],
+  'sky-foundry': [['Anika Rao', 'Chukka (voice)'], ['Harsha Varma', 'Old Kiln (voice)']],
+  'hollow-pines': [['June Ashby', 'Nell Whitlock'], ['Owen Marsh', 'The Surveyor']],
+  'rooftop-kites': [['Suresh Bhandari', 'Dadaji'], ['Pooja Nair', 'Guddi'], ['Aman Qureshi', 'Bittu']],
+  'glass-desert': [['Elena Voss', 'Dr. Imre'], ['Sami Haddad', 'Nadir']],
+  'second-innings': [['Mohan Pillai', 'Coach Varkey'], ['Anju Thomas', 'Leela']],
+  tidebreaker: [['Sahana Gowda', 'Kadali'], ['Prithvi Shetty', 'Varuna']],
+  'brass-hours': [['Margaret Cole', 'Mrs. Lin'], ['Daniel Ferris', 'Ambrose']],
+  'margazhi-pookkal': [['Meera Sundar', 'Yazhini'], ['Karthik Selvan', 'Muthu']],
+  'nizhal-saatchi': [['Priya Natarajan', 'Inspector Kavya'], ['R. Devan', 'The Archivist']],
+  'kalyana-galatta': [['Senthil Mani', 'Uncle Pandi'], ['Lakshmi Priya', 'Bride Anu']],
+  'iravu-veedu': [['Vani Krishnan', 'Meenal'], ['Gautham Raj', 'Sathya']],
+  'zero-meridian': [['Nadia Cole', 'Reyes'], ['Peter Lindqvist', 'Harrow']],
+  'nanna-bata': [['Venkata Subbaiah', 'Ramayya'], ['Sai Charan', 'Srinu']],
+  kaayal: [['Biju Mathew', 'SI Antony'], ['Neethu Varghese', 'Mariam']],
+}

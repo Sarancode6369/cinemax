@@ -1,0 +1,64 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #080808;
+  --color-surface: #111111;
+  --color-card: #171717;
+  --color-raised: #202020;
+  --color-line: #303030;
+  --color-red: #f32f35;
+  --color-red-hover: #d9232b;
+  --color-paper: #ffffff;
+  --color-soft: #b8b8b8;
+  --color-mute: #858585;
+  --color-success: #15803d;
+  --font-display: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
+  --font-sans: 'Figtree Variable', system-ui, sans-serif;
+  --font-wide: 'Unbounded Variable', system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; color-scheme: dark; }
+  body { @apply bg-ink text-paper font-sans antialiased; }
+  h1, h2, h3 { @apply font-display; text-wrap: balance; }
+  :focus-visible { outline: 2px solid var(--color-paper); outline-offset: 3px; }
+  button, select, a { cursor: pointer; }
+}
+
+@layer components {
+  .shell { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply bg-red text-white hover:bg-red-hover; }
+  .btn-ghost { @apply border border-line bg-raised/60 text-paper hover:border-red hover:text-red; }
+  .section-title { @apply font-wide text-lg font-semibold uppercase leading-tight sm:text-2xl; }
+  /* Red button with the two notches of a torn ticket. */
+  .btn-ticket { @apply inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-bold text-white bg-red transition-colors hover:bg-red-hover; mask: radial-gradient(circle 6px at 0 50%, #0000 98%, #000) left / 51% 100% no-repeat, radial-gradient(circle 6px at 100% 50%, #0000 98%, #000) right / 50% 100% no-repeat; }
+  .seats { background: radial-gradient(ellipse 16px 13px at 50% 100%, #161616 98%, #0000) 0 0 / 40px 26px repeat-x; }
+  .scallop { background: radial-gradient(circle at 50% 0, var(--color-ink) 15px, #0000 16px) 0 0 / 34px 18px repeat-x; }
+  .ambient-red { background: radial-gradient(ellipse 55% 45% at 72% 100%, rgb(243 47 53 / .16), transparent 70%); }
+  .anchor { scroll-margin-top: 11rem; }
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
+
+/* Print only the ticket, on white, keeping its colours. */
+@media print {
+  :root, html { color-scheme: light !important; }
+  .no-print { display: none !important; }
+  html, body { background: #fff !important; }
+  .ticket { box-shadow: none !important; break-inside: avoid; print-color-adjust: exact; -webkit-print-color-adjust: exact; margin: 0 auto; }
+  @page { margin: 12mm; }
+}
+
+.poster-loading {
+  background: linear-gradient(100deg, #171717 30%, #2a2a2a 50%, #171717 70%) 0 0 / 250% 100%;
+  color: transparent;
+  animation: poster-shimmer 1.3s linear infinite;
+}
+@keyframes poster-shimmer { to { background-position: -250% 0; } }
+@media (prefers-reduced-motion: reduce) { .poster-loading { animation: none; } }
